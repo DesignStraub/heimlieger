@@ -4,7 +4,7 @@ Eine selbstfahrende Liege, die dich über Radwege und durch die Innenstadt zur P
 
 ![Heimlieger mit offenen Flügeltüren](docs/images/hero.jpg)
 
-**[Short ansehen (58 Sekunden, Vorschau)](video/heimlieger_vorschau.mp4)**
+**[Short auf YouTube ansehen](https://www.youtube.com/shorts/qpUEEvzZ7Cw)** (58 Sekunden, auch [als Datei](video/heimlieger_vorschau.mp4))
 
 > **Stand: Konzeptstudie.** Nichts davon ist gebaut, getestet oder für die Straße zugelassen. Bitte nicht betrunken nachbauen.
 

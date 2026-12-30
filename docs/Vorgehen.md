@@ -14,6 +14,7 @@ So ist der Heimlieger entstanden. Der Ablauf passt für jedes Projekt, das ein C
 | 6. Standbilder prüfen | Blender | Kontaktbogen |
 | 7. Alles rendern (rund eine Stunde auf einem M2 Pro) | `render.sh` | Einzelbilder je Szene |
 | 8. Untertitel und Schnitt | `schnitt.py`, ffmpeg | fertiges MP4 |
+| 9. Hochladen | `youtube.py`, YouTube Data API | erst privat, nach Prüfung öffentlich |
 
 ## Was sich bewährt hat
 

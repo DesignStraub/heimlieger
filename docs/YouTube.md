@@ -1,5 +1,7 @@
 # Veröffentlichung als YouTube-Short
 
+Veröffentlicht am 30. Dezember 2026: https://www.youtube.com/shorts/qpUEEvzZ7Cw. Der Abschnitt „Sendezeit“ war die Empfehlung davor.
+
 ## Sendezeit
 
 **Empfehlung: Donnerstag, 31. Dezember 2026, 16:00 Uhr.** An Silvester planen viele gerade ihre Party und den Heimweg, das passt genau zum Thema.
