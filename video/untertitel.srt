@@ -1,0 +1,51 @@
+1
+00:00:01,600 --> 00:00:05,476
+Ziel: Party. Elf Minuten. Bitte liegen bleiben.
+
+2
+00:00:05,706 --> 00:00:07,184
+Nichts lieber als das.
+
+3
+00:00:08,050 --> 00:00:13,931
+Vier Lenkmodule. Ein Lidar. Flügeltüren. Und das Wichtigste: ein Getränkehalter.
+
+4
+00:00:15,483 --> 00:00:18,119
+Ich warte draußen. Einer muss ja fahren.
+
+5
+00:00:20,899 --> 00:00:22,158
+Nach Hause, Schatz!
+
+6
+00:00:23,158 --> 00:00:24,280
+Ich bin eine Liege.
+
+7
+00:00:29,033 --> 00:00:30,011
+Döööner!
+
+8
+00:00:29,952 --> 00:00:32,383
+Döner erkannt. Route wird angepasst.
+
+9
+00:00:37,683 --> 00:00:39,030
+Mir geht's suuuper.
+
+10
+00:00:39,248 --> 00:00:40,595
+Der Eimer ist rechts.
+
+11
+00:00:45,791 --> 00:00:48,326
+Sie sind zu Hause. Sie dürfen aufstehen.
+
+12
+00:00:50,226 --> 00:00:51,193
+Oder auch nicht.
+
+13
+00:00:53,975 --> 00:00:56,881
+Heimlieger. Du liegst. Sie fährt.

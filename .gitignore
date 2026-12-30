@@ -1,0 +1,12 @@
+.DS_Store
+video/frames/
+video/texte/
+video/audio/mix_roh.wav
+docs/images/roh_*.png
+*.blend
+*.blend1
+__pycache__/
+video/heimlieger_short.mp4
+video/audio/mix.wav
+video/audio/platzhalter/
+video/audio/elevenlabs/

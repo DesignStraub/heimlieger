@@ -1,0 +1,176 @@
+{
+ "groesse_cm": [
+  206.2,
+  90.1,
+  160.5
+ ],
+ "volumen_cm3": {
+  "Rahmen": {
+   "Laengstraeger_links": 660.0,
+   "Laengstraeger_rechts": 660.0,
+   "Quertraeger_1": 255.0,
+   "Quertraeger_2": 255.0,
+   "Quertraeger_3": 255.0,
+   "Quertraeger_4": 255.0
+  },
+  "Rad_VL": {
+   "Reifen_VL": 2224.64,
+   "Felge_VL": 1523.3,
+   "Achse_VL": 12.57
+  },
+  "Lenkmodul_VL": {
+   "Schwinge_VL": 163.8,
+   "Gabelkopf_VL": 63.75,
+   "Lenkmotor_VL": 277.09,
+   "Lenkachse_VL": 4.52
+  },
+  "Rad_VR": {
+   "Reifen_VR": 2224.64,
+   "Felge_VR": 1523.3,
+   "Achse_VR": 12.57
+  },
+  "Lenkmodul_VR": {
+   "Schwinge_VR": 163.8,
+   "Gabelkopf_VR": 63.75,
+   "Lenkmotor_VR": 277.09,
+   "Lenkachse_VR": 4.52
+  },
+  "Rad_HL": {
+   "Reifen_HL": 2224.64,
+   "Felge_HL": 1523.3,
+   "Achse_HL": 12.57
+  },
+  "Lenkmodul_HL": {
+   "Schwinge_HL": 163.8,
+   "Gabelkopf_HL": 63.75,
+   "Lenkmotor_HL": 277.09,
+   "Lenkachse_HL": 4.52
+  },
+  "Rad_HR": {
+   "Reifen_HR": 2224.64,
+   "Felge_HR": 1523.3,
+   "Achse_HR": 12.57
+  },
+  "Lenkmodul_HR": {
+   "Schwinge_HR": 163.8,
+   "Gabelkopf_HR": 63.75,
+   "Lenkmotor_HR": 277.09,
+   "Lenkachse_HR": 4.52
+  },
+  "Energie": {
+   "Akkukasten": 37889.48
+  },
+  "Rechner": {
+   "Rechnerbox": 5488.0
+  },
+  "Liegeschale": {
+   "Schale_Ruecken": 5119.06,
+   "Schale_Sitz": 3805.19,
+   "Schale_Beine": 4606.4,
+   "Stuetze_1L": 23.65,
+   "Stuetze_1R": 23.65,
+   "Traverse_1": 187.0,
+   "Stuetze_2L": 39.6,
+   "Stuetze_2R": 39.6,
+   "Stuetze_3L": 21.73,
+   "Stuetze_3R": 21.73,
+   "Traverse_3": 187.0,
+   "Traverse_Lehne": 187.0,
+   "Lehnenstuetze_L": 104.5,
+   "Lehnenstuetze_R": 104.5
+  },
+  "Polster": {
+   "Polster_Ruecken": 31973.26,
+   "Polster_Sitz": 23411.18,
+   "Polster_Beine": 30498.23,
+   "Kopfkissen": 3394.4
+  },
+  "Armlehnen": {
+   "Pfosten_links_1": 66.0,
+   "Pfosten_links_2": 66.0,
+   "Lehne_links": 1362.38,
+   "Pfosten_rechts_1": 66.0,
+   "Pfosten_rechts_2": 66.0,
+   "Lehne_rechts": 1362.38
+  },
+  "Zubehoer": {
+   "Notaus_Sockel": 64.34,
+   "Notaus_Pilz": 59.42,
+   "Getraenkehalter": 84.45,
+   "Notfalleimer": 489.89,
+   "Eimerkonsole": 171.0
+  },
+  "Dach": {
+   "Heck": 6643.58,
+   "Dachholm": 1087.3,
+   "Bugscheibe": 3871.33,
+   "Bughaube": 1611.04,
+   "Lidar_Sockel": 452.39,
+   "Lidar": 585.97
+  },
+  "Tuer_links": {
+   "Tuerrahmen_links": 1547.86,
+   "Tuerglas_links": 4346.39
+  },
+  "Tuer_rechts": {
+   "Tuerrahmen_rechts": 1544.6,
+   "Tuerglas_rechts": 4346.58
+  },
+  "Schuerze": {
+   "Schuerze": 9681.52,
+   "Lichtband": 459.62
+  },
+  "Front": {
+   "Scheinwerferring_links": 88.67,
+   "Scheinwerfer_links": 91.61,
+   "Scheinwerferring_rechts": 88.67,
+   "Scheinwerfer_rechts": 91.61,
+   "Radar": 28.0,
+   "Ruecklicht": 109.2,
+   "Kamera_links": 7.39,
+   "Kamera_rechts": 7.39
+  }
+ },
+ "kollisionen": [
+  [
+   "Dachholm",
+   "Lidar_Sockel",
+   68.07
+  ],
+  [
+   "Schuerze",
+   "Scheinwerferring_links",
+   11.08
+  ],
+  [
+   "Schuerze",
+   "Scheinwerfer_links",
+   9.16
+  ],
+  [
+   "Schuerze",
+   "Scheinwerferring_rechts",
+   11.08
+  ],
+  [
+   "Schuerze",
+   "Scheinwerfer_rechts",
+   9.16
+  ],
+  [
+   "Schuerze",
+   "Radar",
+   4.0
+  ],
+  [
+   "Schuerze",
+   "Kamera_links",
+   0.62
+  ],
+  [
+   "Schuerze",
+   "Kamera_rechts",
+   0.62
+  ]
+ ]
+}

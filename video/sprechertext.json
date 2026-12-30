@@ -1,0 +1,80 @@
+[
+ {
+  "id": "01_ki",
+  "rolle": "KI",
+  "szene": 1,
+  "text": "Ziel: Party. Elf Minuten. Bitte liegen bleiben."
+ },
+ {
+  "id": "02_kalle",
+  "rolle": "Kalle",
+  "szene": 1,
+  "text": "Nichts lieber als das."
+ },
+ {
+  "id": "03_ki",
+  "rolle": "KI",
+  "szene": 2,
+  "text": "Vier Lenkmodule. Ein Lidar. Flügeltüren. Und das Wichtigste: ein Getränkehalter."
+ },
+ {
+  "id": "04_ki",
+  "rolle": "KI",
+  "szene": 3,
+  "text": "Ich warte draußen. Einer muss ja fahren."
+ },
+ {
+  "id": "05_kalle",
+  "rolle": "Kalle",
+  "szene": 4,
+  "text": "Nach Hause, Schatz!"
+ },
+ {
+  "id": "06_ki",
+  "rolle": "KI",
+  "szene": 4,
+  "text": "Ich bin eine Liege."
+ },
+ {
+  "id": "07_kalle",
+  "rolle": "Kalle",
+  "szene": 5,
+  "text": "Döööner!"
+ },
+ {
+  "id": "08_ki",
+  "rolle": "KI",
+  "szene": 5,
+  "text": "Döner erkannt. Route wird angepasst."
+ },
+ {
+  "id": "09_kalle",
+  "rolle": "Kalle",
+  "szene": 6,
+  "text": "Mir geht's suuuper."
+ },
+ {
+  "id": "10_ki",
+  "rolle": "KI",
+  "szene": 6,
+  "text": "Der Eimer ist rechts."
+ },
+ {
+  "id": "11_ki",
+  "rolle": "KI",
+  "szene": 7,
+  "text": "Sie sind zu Hause. Sie dürfen aufstehen."
+ },
+ {
+  "id": "12_ki",
+  "rolle": "KI",
+  "szene": 7,
+  "text": "Oder auch nicht."
+ },
+ {
+  "id": "13_ki",
+  "rolle": "KI",
+  "szene": 8,
+  "text": "Heimlieger. Du liegst. Sie fährt."
+ }
+]
