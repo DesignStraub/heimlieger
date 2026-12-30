@@ -23,6 +23,7 @@ Ziel: Party. Elf Minuten. Bitte liegen bleiben.
 Der Heimlieger ist eine selbstfahrende Liege für Radweg und Innenstadt, mit Dach, Flügeltüren, Lidar und Getränkehalter. Konzeptstudie: nicht gebaut und nicht für die Straße zugelassen.
 
 Konstruiert in Fusion 360, animiert in Blender, gebaut mit Claude.
+CAD und Making-of: https://github.com/DesignStraub/heimlieger
 Stimmen: elevenlabs.io
 
 Wer trinkt, fährt nicht. Auch keine Liege.
