@@ -5,6 +5,8 @@ from mathutils import Matrix, Quaternion, Vector
 
 DATA = os.path.expanduser("~/Library/Application Support/Blender/5.1/extensions/.user/blender_org/mpfb/data/")
 
+ANZUG = "male_casualsuit03"
+
 
 def upd():
     bpy.context.view_layer.update()
@@ -29,7 +31,7 @@ class Kalle:
             TS.load_target(h, ex + n + ".target.gz", weight=0.0, name=n)
         self.rig = H.add_builtin_rig(h, "default")
         H.set_character_skin(DATA + "skins/young_caucasian_male/young_caucasian_male.mhmat", h, skin_type="ENHANCED_SSS")
-        for typ, art in (("eyes/high-poly/high-poly", "Eyes"), ("hair/short02/short02", "Hair"), ("clothes/male_casualsuit03/male_casualsuit03", "Clothes"),
+        for typ, art in (("eyes/high-poly/high-poly", "Eyes"), ("hair/short02/short02", "Hair"), (f"clothes/{ANZUG}/{ANZUG}", "Clothes"),
                          ("clothes/shoes01/shoes01", "Clothes"), ("eyebrows/eyebrow010/eyebrow010", "Eyebrows"), ("teeth/teeth_base/teeth_base", "Teeth")):
             H.add_mhclo_asset(DATA + typ + ".mhclo", h, asset_type=art, subdiv_levels=1, material_type="MAKESKIN")
         self.objs = [o for o in bpy.data.objects if o not in vor]

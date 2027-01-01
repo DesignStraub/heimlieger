@@ -18,6 +18,7 @@ Neu gezeichnet mit richtigem Fahrgestell, Kaufteilen und ebenen Karosserieplatte
 | [Konzept](docs/v2/Konzept.md) | was sich gegenüber v1 geändert hat und was offen ist |
 | [Auslegung](docs/v2/Auslegung.md) | Masse, Antrieb, Bremse, Kippen, Rahmen |
 | `cad/v2/` | Modell als Skript, F3D und STEP |
+| [Short ansehen](https://www.youtube.com/shorts/2kDatGbz-pc) | 15 Sekunden Nachtfahrt ([Text dazu](docs/YouTube2.md)). Szenen: `video/kino2.py`, Ton: `video/ton2.py`, Schnitt: `video/schnitt2.py` |
 
 ![Ansichten v2](docs/images/v2/ansichten.jpg)
 
