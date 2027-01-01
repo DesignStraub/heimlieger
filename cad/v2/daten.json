@@ -1,0 +1,224 @@
+{
+ "groesse_mm": [
+  2510,
+  948,
+  1178
+ ],
+ "offen_mm": {
+  "breite": 1888,
+  "hoehe": 1485
+ },
+ "gasfeder": [
+  [
+   238,
+   334,
+   858
+  ],
+  [
+   238,
+   220,
+   1114
+  ]
+ ],
+ "radstand": 1700,
+ "spur": 780,
+ "lenkwinkel": 32,
+ "rad_r": 208,
+ "leer_kg": 176.3,
+ "schwerpunkt_mm": [
+  734,
+  1,
+  390
+ ],
+ "fahrgast_schwerpunkt_mm": [
+  619,
+  0,
+  630
+ ],
+ "gruppen_kg": {
+  "Rahmen": 23.5,
+  "Hinterachse": 24.7,
+  "Vorderachse": 14.8,
+  "Raeder": 21.4,
+  "Lenkung": 4.8,
+  "Bremse": 7.1,
+  "Elektrik": 19.9,
+  "Liege": 18.0,
+  "Geruest": 8.8,
+  "Karosserie": 18.8,
+  "Tuer": 12.0,
+  "Licht_Sensoren": 2.5
+ },
+ "flaechen_m2": {
+  "Lack": 2.69,
+  "Dibond_dunkel": 2.1,
+  "Scheibe": 2.17
+ },
+ "platten": {
+  "Seite_hinten": [
+   623,
+   390,
+   0.166
+  ],
+  "Seite_vorn": [
+   781,
+   435,
+   0.208
+  ],
+  "Schwellerblende": [
+   926,
+   121,
+   0.112
+  ],
+  "C_Blende": [
+   623,
+   535,
+   0.234
+  ],
+  "Dreieckfenster": [
+   941,
+   535,
+   0.099
+  ],
+  "Dach": [
+   790,
+   600,
+   0.256
+  ],
+  "Frontscheibe": [
+   1052,
+   920,
+   0.799
+  ],
+  "Motorhaube": [
+   920,
+   526,
+   0.474
+  ],
+  "Front": [
+   660,
+   247,
+   0.163
+  ],
+  "Bugecke": [
+   270,
+   148,
+   0.038
+  ],
+  "Heckscheibe": [
+   920,
+   544,
+   0.414
+  ],
+  "Heckklappe": [
+   920,
+   390,
+   0.359
+  ],
+  "Tuer_unten": [
+   918,
+   310,
+   0.285
+  ],
+  "Tuer_Fenster": [
+   1098,
+   535,
+   0.381
+  ],
+  "Tuer_Dach": [
+   506,
+   210,
+   0.106
+  ]
+ },
+ "staebe": {
+  "Tuerpfosten_hinten": [
+   368,
+   2
+  ],
+  "Tuerpfosten_vorn": [
+   368,
+   2
+  ],
+  "Guertelrohr_hinten": [
+   579,
+   2
+  ],
+  "Guertelrohr_vorn": [
+   300,
+   2
+  ],
+  "C_Saeule": [
+   534,
+   2
+  ],
+  "A_Saeule": [
+   1032,
+   2
+  ],
+  "Dachrohr_hinten": [
+   210,
+   2
+  ],
+  "Dachholm": [
+   500,
+   2
+  ],
+  "Dachspriegel_hinten": [
+   604,
+   1
+  ],
+  "Dachspriegel_Mitte": [
+   604,
+   1
+  ],
+  "Dachspriegel_vorn": [
+   604,
+   1
+  ],
+  "Windlauf": [
+   912,
+   1
+  ],
+  "Heckrohr": [
+   353,
+   2
+  ],
+  "Heckscheibenrohr": [
+   531,
+   2
+  ],
+  "Heckquerrohr_oben": [
+   862,
+   1
+  ],
+  "Heckquerrohr_unten": [
+   862,
+   1
+  ],
+  "Haubenrohr": [
+   417,
+   2
+  ],
+  "Bugrohr": [
+   220,
+   2
+  ],
+  "Bugquerrohr_oben": [
+   912,
+   1
+  ],
+  "Bugquerrohr_unten": [
+   862,
+   1
+  ],
+  "Bugtraeger": [
+   109,
+   2
+  ],
+  "Hecktraeger_aussen": [
+   165,
+   2
+  ]
+ }
+}

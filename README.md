@@ -2,15 +2,34 @@
 
 Eine selbstfahrende Liege, die dich über Radwege und durch die Innenstadt zur Party bringt und danach wieder nach Hause. Du liegst, sie fährt. Mit Dach, Flügeltüren und Getränkehalter.
 
+![Heimlieger v2](docs/images/v2/hero.jpg)
+
+> **Stand: Konzept.** Nichts davon ist gebaut, getestet oder für die Straße zugelassen. Bitte nicht betrunken nachbauen.
+
+## Version 2: das baubare Auto
+
+Neu gezeichnet mit richtigem Fahrgestell, Kaufteilen und ebenen Karosserieplatten. Rund 4.700 € Teilekosten, Schweißen ist nicht nötig.
+
+| | |
+|---|---|
+| **[Bauanleitung](docs/v2/Bauanleitung.md)** | zwölf Schritte mit Bildern und Prüfungen |
+| [Stückliste](docs/v2/Stueckliste.md) | Teile, Preise, Links, in vier Ausbaustufen |
+| [Schnittliste](docs/v2/Schnittliste.md) | Profile, Rohre und Schneidvorlagen |
+| [Konzept](docs/v2/Konzept.md) | was sich gegenüber v1 geändert hat und was offen ist |
+| [Auslegung](docs/v2/Auslegung.md) | Masse, Antrieb, Bremse, Kippen, Rahmen |
+| `cad/v2/` | Modell als Skript, F3D und STEP |
+
+![Ansichten v2](docs/images/v2/ansichten.jpg)
+
+## Version 1: die Gondel aus dem Video
+
 ![Heimlieger mit offenen Flügeltüren](docs/images/hero.jpg)
 
 **[Short auf YouTube ansehen](https://www.youtube.com/shorts/qpUEEvzZ7Cw)** (58 Sekunden, auch [als Datei](video/heimlieger_vorschau.mp4))
 
-> **Stand: Konzeptstudie.** Nichts davon ist gebaut, getestet oder für die Straße zugelassen. Bitte nicht betrunken nachbauen.
-
 ![Ansichten mit Hauptmaßen](docs/images/ansichten.png)
 
-## Eckdaten
+### Eckdaten v1
 
 | | |
 |---|---|
@@ -22,7 +41,7 @@ Eine selbstfahrende Liege, die dich über Radwege und durch die Innenstadt zur P
 | Sensorik | Lidar, 2 Kameras, Radar |
 | Wichtigstes Bauteil | Getränkehalter |
 
-## Inhalt
+### Inhalt v1
 
 | Pfad | Inhalt |
 |---|---|

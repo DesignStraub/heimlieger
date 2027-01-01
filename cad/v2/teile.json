@@ -1,0 +1,1437 @@
+[
+ {
+  "name": "Laengsholm_L",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 4.77
+ },
+ {
+  "name": "Laengsholm_R",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 4.77
+ },
+ {
+  "name": "Quertraeger_1",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.48
+ },
+ {
+  "name": "Quertraeger_2",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.48
+ },
+ {
+  "name": "Quertraeger_3",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.48
+ },
+ {
+  "name": "Quertraeger_4",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.48
+ },
+ {
+  "name": "Quertraeger_5",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.48
+ },
+ {
+  "name": "Quertraeger_6",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.48
+ },
+ {
+  "name": "Quertraeger_7",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.48
+ },
+ {
+  "name": "Heckstuetze_L",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.24
+ },
+ {
+  "name": "Heckstuetze_R",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.24
+ },
+ {
+  "name": "Hecktraeger_L",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.945
+ },
+ {
+  "name": "Hecktraeger_R",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.945
+ },
+ {
+  "name": "Heckstrebe_L",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.33
+ },
+ {
+  "name": "Heckstrebe_R",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.33
+ },
+ {
+  "name": "Federtraverse_hinten",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.6
+ },
+ {
+  "name": "Hecktraverse",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.48
+ },
+ {
+  "name": "Schweller_L",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 1.71
+ },
+ {
+  "name": "Schweller_R",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 1.71
+ },
+ {
+  "name": "Ausleger_1_L",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.321
+ },
+ {
+  "name": "Ausleger_1_R",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.321
+ },
+ {
+  "name": "Ausleger_2_L",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.321
+ },
+ {
+  "name": "Ausleger_2_R",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.321
+ },
+ {
+  "name": "Ausleger_3_L",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.321
+ },
+ {
+  "name": "Ausleger_3_R",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.321
+ },
+ {
+  "name": "Federturm_vorn_L",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.345
+ },
+ {
+  "name": "Federturm_vorn_R",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.345
+ },
+ {
+  "name": "Federtraverse_vorn",
+  "gruppe": "Rahmen",
+  "schritt": 1,
+  "material": "Alu",
+  "kg": 0.48
+ },
+ {
+  "name": "Achsrohr_hinten_L",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 2.0
+ },
+ {
+  "name": "Achsrohr_hinten_R",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 2.0
+ },
+ {
+  "name": "Nabe_hinten_L",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 1.0
+ },
+ {
+  "name": "Nabe_hinten_R",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 1.0
+ },
+ {
+  "name": "Differenzial",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Guss",
+  "kg": 6.0
+ },
+ {
+  "name": "Motor_48V_1000W",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Schwarz",
+  "kg": 6.0
+ },
+ {
+  "name": "Schwinge_L",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 1.7
+ },
+ {
+  "name": "Schwinge_R",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 1.7
+ },
+ {
+  "name": "Schwingenquerrohr",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 0.5
+ },
+ {
+  "name": "Schwingenlager_L",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 0.3
+ },
+ {
+  "name": "Schwingenlager_R",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 0.3
+ },
+ {
+  "name": "Federbein_hinten_L",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Feder",
+  "kg": 1.1
+ },
+ {
+  "name": "Federbein_hinten_R",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Feder",
+  "kg": 1.1
+ },
+ {
+  "name": "Querlenker_unten_L",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 1.3
+ },
+ {
+  "name": "Querlenker_unten_R",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 1.3
+ },
+ {
+  "name": "Querlenker_oben_L",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 0.9
+ },
+ {
+  "name": "Querlenker_oben_R",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 0.9
+ },
+ {
+  "name": "Lenkerbock_unten_L",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 0.5
+ },
+ {
+  "name": "Lenkerbock_unten_R",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 0.5
+ },
+ {
+  "name": "Lenkerbock_oben_L",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 0.9
+ },
+ {
+  "name": "Lenkerbock_oben_R",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 0.9
+ },
+ {
+  "name": "Achsschenkel_L",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 1.4
+ },
+ {
+  "name": "Achsschenkel_R",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 1.4
+ },
+ {
+  "name": "Nabe_vorn_L",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 0.9
+ },
+ {
+  "name": "Nabe_vorn_R",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 0.9
+ },
+ {
+  "name": "Federbein_vorn_L",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Feder",
+  "kg": 1.2
+ },
+ {
+  "name": "Federbein_vorn_R",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Feder",
+  "kg": 1.2
+ },
+ {
+  "name": "Federbock_vorn_L",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 0.3
+ },
+ {
+  "name": "Federbock_vorn_R",
+  "gruppe": "Vorderachse",
+  "schritt": 3,
+  "material": "Stahl",
+  "kg": 0.3
+ },
+ {
+  "name": "Adapterscheibe_HL",
+  "gruppe": "Raeder",
+  "schritt": 4,
+  "material": "Alu",
+  "kg": 0.35
+ },
+ {
+  "name": "Reifen_HL",
+  "gruppe": "Raeder",
+  "schritt": 4,
+  "material": "Gummi",
+  "kg": 2.6
+ },
+ {
+  "name": "Felge_HL",
+  "gruppe": "Raeder",
+  "schritt": 4,
+  "material": "Felge",
+  "kg": 2.4
+ },
+ {
+  "name": "Adapterscheibe_HR",
+  "gruppe": "Raeder",
+  "schritt": 4,
+  "material": "Alu",
+  "kg": 0.35
+ },
+ {
+  "name": "Reifen_HR",
+  "gruppe": "Raeder",
+  "schritt": 4,
+  "material": "Gummi",
+  "kg": 2.6
+ },
+ {
+  "name": "Felge_HR",
+  "gruppe": "Raeder",
+  "schritt": 4,
+  "material": "Felge",
+  "kg": 2.4
+ },
+ {
+  "name": "Adapterscheibe_VL",
+  "gruppe": "Raeder",
+  "schritt": 4,
+  "material": "Alu",
+  "kg": 0.35
+ },
+ {
+  "name": "Reifen_VL",
+  "gruppe": "Raeder",
+  "schritt": 4,
+  "material": "Gummi",
+  "kg": 2.6
+ },
+ {
+  "name": "Felge_VL",
+  "gruppe": "Raeder",
+  "schritt": 4,
+  "material": "Felge",
+  "kg": 2.4
+ },
+ {
+  "name": "Adapterscheibe_VR",
+  "gruppe": "Raeder",
+  "schritt": 4,
+  "material": "Alu",
+  "kg": 0.35
+ },
+ {
+  "name": "Reifen_VR",
+  "gruppe": "Raeder",
+  "schritt": 4,
+  "material": "Gummi",
+  "kg": 2.6
+ },
+ {
+  "name": "Felge_VR",
+  "gruppe": "Raeder",
+  "schritt": 4,
+  "material": "Felge",
+  "kg": 2.4
+ },
+ {
+  "name": "Zahnstangenlenkung",
+  "gruppe": "Lenkung",
+  "schritt": 5,
+  "material": "Guss",
+  "kg": 2.0
+ },
+ {
+  "name": "Spurstange_L",
+  "gruppe": "Lenkung",
+  "schritt": 5,
+  "material": "Stahl",
+  "kg": 0.3
+ },
+ {
+  "name": "Spurstange_R",
+  "gruppe": "Lenkung",
+  "schritt": 5,
+  "material": "Stahl",
+  "kg": 0.3
+ },
+ {
+  "name": "Lenkmotor",
+  "gruppe": "Lenkung",
+  "schritt": 5,
+  "material": "Schwarz",
+  "kg": 2.2
+ },
+ {
+  "name": "Lenkgeber",
+  "gruppe": "Lenkung",
+  "schritt": 5,
+  "material": "Platine",
+  "kg": 0.05
+ },
+ {
+  "name": "Bremsscheibe_vorn_L",
+  "gruppe": "Bremse",
+  "schritt": 6,
+  "material": "Stahl",
+  "kg": 0.4
+ },
+ {
+  "name": "Bremsscheibe_vorn_R",
+  "gruppe": "Bremse",
+  "schritt": 6,
+  "material": "Stahl",
+  "kg": 0.4
+ },
+ {
+  "name": "Bremssattel_vorn_L",
+  "gruppe": "Bremse",
+  "schritt": 6,
+  "material": "Rot",
+  "kg": 0.5
+ },
+ {
+  "name": "Bremssattel_vorn_R",
+  "gruppe": "Bremse",
+  "schritt": 6,
+  "material": "Rot",
+  "kg": 0.5
+ },
+ {
+  "name": "Bremsscheibe_hinten_L",
+  "gruppe": "Bremse",
+  "schritt": 6,
+  "material": "Stahl",
+  "kg": 0.8
+ },
+ {
+  "name": "Bremsscheibe_hinten_R",
+  "gruppe": "Bremse",
+  "schritt": 6,
+  "material": "Stahl",
+  "kg": 0.8
+ },
+ {
+  "name": "Bremssattel_hinten_L",
+  "gruppe": "Bremse",
+  "schritt": 6,
+  "material": "Rot",
+  "kg": 0.6
+ },
+ {
+  "name": "Bremssattel_hinten_R",
+  "gruppe": "Bremse",
+  "schritt": 6,
+  "material": "Rot",
+  "kg": 0.6
+ },
+ {
+  "name": "Bremsaktor_vorn",
+  "gruppe": "Bremse",
+  "schritt": 6,
+  "material": "Schwarz",
+  "kg": 1.5
+ },
+ {
+  "name": "Federspeicher_hinten",
+  "gruppe": "Bremse",
+  "schritt": 6,
+  "material": "Rot",
+  "kg": 1.0
+ },
+ {
+  "name": "Akkuwanne",
+  "gruppe": "Elektrik",
+  "schritt": 7,
+  "material": "Alu",
+  "kg": 0.9
+ },
+ {
+  "name": "Akku_48V_30Ah",
+  "gruppe": "Elektrik",
+  "schritt": 7,
+  "material": "Blau",
+  "kg": 12.7
+ },
+ {
+  "name": "Elektrikkasten",
+  "gruppe": "Elektrik",
+  "schritt": 7,
+  "material": "Schwarz",
+  "kg": 6.0
+ },
+ {
+  "name": "Hauptschalter",
+  "gruppe": "Elektrik",
+  "schritt": 7,
+  "material": "Rot",
+  "kg": 0.3
+ },
+ {
+  "name": "Brett_Lehne",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Holz",
+  "kg": 3.528
+ },
+ {
+  "name": "Polster_Lehne",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Polster",
+  "kg": 1.383
+ },
+ {
+  "name": "Brett_Sitz",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Holz",
+  "kg": 1.711
+ },
+ {
+  "name": "Polster_Sitz",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Polster",
+  "kg": 0.733
+ },
+ {
+  "name": "Brett_Wade",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Holz",
+  "kg": 1.646
+ },
+ {
+  "name": "Polster_Wade",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Polster",
+  "kg": 0.523
+ },
+ {
+  "name": "Fussbrett",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Holz",
+  "kg": 0.998
+ },
+ {
+  "name": "Kopfkissen",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Weiss",
+  "kg": 0.5
+ },
+ {
+  "name": "Beckengurt",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Gurt",
+  "kg": 1.5
+ },
+ {
+  "name": "Lehnenstuetze",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Alu",
+  "kg": 1.0
+ },
+ {
+  "name": "Getraenkehalter",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Schwarz",
+  "kg": 0.2
+ },
+ {
+  "name": "Eimer",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Gelb",
+  "kg": 0.4
+ },
+ {
+  "name": "Not_Aus_innen",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Rot",
+  "kg": 0.3
+ },
+ {
+  "name": "Armlehne_L",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Polster",
+  "kg": 0.5
+ },
+ {
+  "name": "Armlehne_R",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Polster",
+  "kg": 0.5
+ },
+ {
+  "name": "Bodenblech_L",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Dibond_dunkel",
+  "kg": 0.93
+ },
+ {
+  "name": "Bodenblech_R",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Dibond_dunkel",
+  "kg": 0.93
+ },
+ {
+  "name": "Unterboden_hinten",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Dibond_dunkel",
+  "kg": 0.527
+ },
+ {
+  "name": "Unterboden_vorn",
+  "gruppe": "Liege",
+  "schritt": 8,
+  "material": "Dibond_dunkel",
+  "kg": 0.166
+ },
+ {
+  "name": "Tuerpfosten_hinten_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.184
+ },
+ {
+  "name": "Tuerpfosten_hinten_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.184
+ },
+ {
+  "name": "Tuerpfosten_vorn_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.184
+ },
+ {
+  "name": "Tuerpfosten_vorn_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.184
+ },
+ {
+  "name": "Guertelrohr_hinten_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.289
+ },
+ {
+  "name": "Guertelrohr_hinten_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.289
+ },
+ {
+  "name": "Guertelrohr_vorn_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.15
+ },
+ {
+  "name": "Guertelrohr_vorn_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.15
+ },
+ {
+  "name": "C_Saeule_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.267
+ },
+ {
+  "name": "C_Saeule_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.267
+ },
+ {
+  "name": "A_Saeule_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.516
+ },
+ {
+  "name": "A_Saeule_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.516
+ },
+ {
+  "name": "Dachrohr_hinten_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.105
+ },
+ {
+  "name": "Dachrohr_hinten_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.105
+ },
+ {
+  "name": "Dachholm_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.25
+ },
+ {
+  "name": "Dachholm_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.25
+ },
+ {
+  "name": "Dachspriegel_hinten",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.302
+ },
+ {
+  "name": "Dachspriegel_Mitte",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.302
+ },
+ {
+  "name": "Dachspriegel_vorn",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.302
+ },
+ {
+  "name": "Windlauf",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.456
+ },
+ {
+  "name": "Heckrohr_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.176
+ },
+ {
+  "name": "Heckrohr_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.176
+ },
+ {
+  "name": "Heckscheibenrohr_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.265
+ },
+ {
+  "name": "Heckscheibenrohr_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.265
+ },
+ {
+  "name": "Heckquerrohr_oben",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.431
+ },
+ {
+  "name": "Heckquerrohr_unten",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.431
+ },
+ {
+  "name": "Haubenrohr_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.209
+ },
+ {
+  "name": "Haubenrohr_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.209
+ },
+ {
+  "name": "Bugrohr_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.11
+ },
+ {
+  "name": "Bugrohr_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.11
+ },
+ {
+  "name": "Bugquerrohr_oben",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.456
+ },
+ {
+  "name": "Bugquerrohr_unten",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.431
+ },
+ {
+  "name": "Bugtraeger_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.054
+ },
+ {
+  "name": "Bugtraeger_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.054
+ },
+ {
+  "name": "Hecktraeger_aussen_L",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.083
+ },
+ {
+  "name": "Hecktraeger_aussen_R",
+  "gruppe": "Geruest",
+  "schritt": 9,
+  "material": "Alu_dunkel",
+  "kg": 0.083
+ },
+ {
+  "name": "Seite_hinten_L",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Lack",
+  "kg": 0.631
+ },
+ {
+  "name": "Seite_hinten_R",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Lack",
+  "kg": 0.631
+ },
+ {
+  "name": "Seite_vorn_L",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Lack",
+  "kg": 0.793
+ },
+ {
+  "name": "Seite_vorn_R",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Lack",
+  "kg": 0.793
+ },
+ {
+  "name": "Schwellerblende_L",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Dibond_dunkel",
+  "kg": 0.427
+ },
+ {
+  "name": "Schwellerblende_R",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Dibond_dunkel",
+  "kg": 0.427
+ },
+ {
+  "name": "C_Blende_L",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Lack",
+  "kg": 0.892
+ },
+ {
+  "name": "C_Blende_R",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Lack",
+  "kg": 0.892
+ },
+ {
+  "name": "Dreieckfenster_L",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Scheibe",
+  "kg": 0.358
+ },
+ {
+  "name": "Dreieckfenster_R",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Scheibe",
+  "kg": 0.358
+ },
+ {
+  "name": "Dach",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Dibond_dunkel",
+  "kg": 0.976
+ },
+ {
+  "name": "Frontscheibe",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Scheibe",
+  "kg": 2.878
+ },
+ {
+  "name": "Motorhaube",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Lack",
+  "kg": 1.807
+ },
+ {
+  "name": "Front",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Dibond_dunkel",
+  "kg": 0.622
+ },
+ {
+  "name": "Bugecke_L",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Lack",
+  "kg": 0.145
+ },
+ {
+  "name": "Bugecke_R",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Lack",
+  "kg": 0.145
+ },
+ {
+  "name": "Heckscheibe",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Scheibe",
+  "kg": 1.489
+ },
+ {
+  "name": "Heckklappe",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Lack",
+  "kg": 1.367
+ },
+ {
+  "name": "Radlauf_hinten_L",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Gummi",
+  "kg": 0.25
+ },
+ {
+  "name": "Radlauf_hinten_R",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Gummi",
+  "kg": 0.25
+ },
+ {
+  "name": "Radlauf_vorn_L",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Gummi",
+  "kg": 0.25
+ },
+ {
+  "name": "Radlauf_vorn_R",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Gummi",
+  "kg": 0.25
+ },
+ {
+  "name": "Radwand_vorn_quer_L",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Dibond_dunkel",
+  "kg": 0.321
+ },
+ {
+  "name": "Radwand_vorn_quer_R",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Dibond_dunkel",
+  "kg": 0.321
+ },
+ {
+  "name": "Radwand_vorn_laengs_L",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Dibond_dunkel",
+  "kg": 0.133
+ },
+ {
+  "name": "Radwand_vorn_laengs_R",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Dibond_dunkel",
+  "kg": 0.133
+ },
+ {
+  "name": "Radwand_hinten_quer_L",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Dibond_dunkel",
+  "kg": 0.243
+ },
+ {
+  "name": "Radwand_hinten_quer_R",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Dibond_dunkel",
+  "kg": 0.243
+ },
+ {
+  "name": "Radwand_hinten_oben_L",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Dibond_dunkel",
+  "kg": 0.395
+ },
+ {
+  "name": "Radwand_hinten_oben_R",
+  "gruppe": "Karosserie",
+  "schritt": 10,
+  "material": "Dibond_dunkel",
+  "kg": 0.395
+ },
+ {
+  "name": "Tuer_unten_L",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Lack",
+  "kg": 1.084
+ },
+ {
+  "name": "Tuer_unten_R",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Lack",
+  "kg": 1.084
+ },
+ {
+  "name": "Tuer_Fenster_L",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Scheibe",
+  "kg": 1.37
+ },
+ {
+  "name": "Tuer_Fenster_R",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Scheibe",
+  "kg": 1.37
+ },
+ {
+  "name": "Tuer_Dach_L",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Dibond_dunkel",
+  "kg": 0.405
+ },
+ {
+  "name": "Tuer_Dach_R",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Dibond_dunkel",
+  "kg": 0.405
+ },
+ {
+  "name": "Tuerrahmen_L",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Alu_dunkel",
+  "kg": 2.07
+ },
+ {
+  "name": "Tuerrahmen_R",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Alu_dunkel",
+  "kg": 2.07
+ },
+ {
+  "name": "Scharnier_L",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Stahl",
+  "kg": 0.5
+ },
+ {
+  "name": "Scharnier_R",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Stahl",
+  "kg": 0.5
+ },
+ {
+  "name": "Gasfeder_L",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Schwarz",
+  "kg": 0.3
+ },
+ {
+  "name": "Gasfeder_R",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Schwarz",
+  "kg": 0.3
+ },
+ {
+  "name": "Gasfederkonsole_L",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Stahl",
+  "kg": 0.1
+ },
+ {
+  "name": "Gasfederkonsole_R",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Stahl",
+  "kg": 0.1
+ },
+ {
+  "name": "Tuergriff_L",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Schwarz",
+  "kg": 0.15
+ },
+ {
+  "name": "Tuergriff_R",
+  "gruppe": "Tuer",
+  "schritt": 11,
+  "material": "Schwarz",
+  "kg": 0.15
+ },
+ {
+  "name": "Scheinwerfer_L",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Licht_weiss",
+  "kg": 0.4
+ },
+ {
+  "name": "Scheinwerfer_R",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Licht_weiss",
+  "kg": 0.4
+ },
+ {
+  "name": "Lichtleiste_vorn",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Licht_weiss",
+  "kg": 0.1
+ },
+ {
+  "name": "Blinker_vorn_L",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Licht_orange",
+  "kg": 0.1
+ },
+ {
+  "name": "Blinker_vorn_R",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Licht_orange",
+  "kg": 0.1
+ },
+ {
+  "name": "Lidar_vorn",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Sensor",
+  "kg": 0.2
+ },
+ {
+  "name": "Lidar_hinten",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Sensor",
+  "kg": 0.2
+ },
+ {
+  "name": "Kamera_vorn",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Sensor",
+  "kg": 0.1
+ },
+ {
+  "name": "GPS_Antenne",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Weiss",
+  "kg": 0.2
+ },
+ {
+  "name": "Ruecklicht",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Licht_rot",
+  "kg": 0.4
+ },
+ {
+  "name": "Blinker_hinten_L",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Licht_orange",
+  "kg": 0.1
+ },
+ {
+  "name": "Blinker_hinten_R",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Licht_orange",
+  "kg": 0.1
+ },
+ {
+  "name": "Ultraschall_vorn_1",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Sensor",
+  "kg": 0.02
+ },
+ {
+  "name": "Ultraschall_vorn_2",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Sensor",
+  "kg": 0.02
+ },
+ {
+  "name": "Ultraschall_vorn_3",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Sensor",
+  "kg": 0.02
+ },
+ {
+  "name": "Ultraschall_vorn_4",
+  "gruppe": "Licht_Sensoren",
+  "schritt": 12,
+  "material": "Sensor",
+  "kg": 0.02
+ }
+]
