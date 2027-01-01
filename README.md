@@ -19,6 +19,7 @@ Neu gezeichnet mit richtigem Fahrgestell, Kaufteilen und ebenen Karosserieplatte
 | [Auslegung](docs/v2/Auslegung.md) | Masse, Antrieb, Bremse, Kippen, Rahmen |
 | `cad/v2/` | Modell als Skript, F3D und STEP |
 | [Short ansehen](https://www.youtube.com/shorts/2kDatGbz-pc) | 15 Sekunden Nachtfahrt ([Text dazu](docs/YouTube2.md)). Szenen: `video/kino2.py`, Ton: `video/ton2.py`, Schnitt: `video/schnitt2.py` |
+| [Neues Short ansehen](https://www.youtube.com/shorts/sSPrOmrpxbU) | 20 Sekunden: einsteigen, schlafen, Ente, aussteigen ([Text dazu](docs/YouTube3.md)). Szenen: `video/kino3.py`, Figur: `video/figur.py`, Ton: `video/ton3.py`, Schnitt: `video/schnitt3.py` |
 
 ![Ansichten v2](docs/images/v2/ansichten.jpg)
 
