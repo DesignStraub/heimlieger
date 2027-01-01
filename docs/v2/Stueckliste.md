@@ -10,13 +10,13 @@ Erzeugt von [`cad/v2/listen.py`](../../cad/v2/listen.py). Preise vom 1. Januar 2
 
 | Ausbaustufe | € |
 |---|---:|
-| 1 Rollendes Fahrgestell | 1.651 |
-| 2 Antrieb, Lenkung, Bremse | 1.098 |
+| 1 Rollendes Fahrgestell | 1.481 |
+| 2 Antrieb, Lenkung, Bremse | 1.293 |
 | 3 Liege und Karosserie | 1.153 |
 | 4 Selbst fahren | 832 |
-| **Zusammen** | **4.734** |
+| **Zusammen** | **4.759** |
 
-Plane 15 % Reserve ein, also rund 5.400 €. Die Stufen kann man nacheinander kaufen. Nach Stufe 2 fährt das Fahrgestell ferngesteuert.
+Plane 15 % Reserve ein, also rund 5.500 €. Die Stufen kann man nacheinander kaufen. Nach Stufe 2 fährt das Fahrgestell ferngesteuert.
 
 **Sparweg:** Ein gebrauchtes, defektes 110er-Kinderquad liefert Querlenker, Achsschenkel, Naben, Federbeine, Bremsen und Lenkungsteile auf einmal. Die Teile passen dann sicher zusammen.
 
@@ -24,7 +24,7 @@ Plane 15 % Reserve ein, also rund 5.400 €. Die Stufen kann man nacheinander ka
 
 | Teil | Menge | € | Herkunft | Worauf achten |
 |---|---|---:|---|---|
-| [Hinterachs-Set 30 Zoll (760 mm) mit Differenzialmotor 48 V / 1500 W, 9,5 : 1, Naben, Bremssattel](https://www.ebay.com/itm/256192037619) | 1 | 390 | F* | Ausführung mit 48 V bestellen, nicht 72 V. Kit mit Schwingenrahmen spart Schweißarbeit |
+| Hinterachse 30 Zoll (760 mm) mit Differenzial **für Kettenantrieb**, Naben, Bremssattel | 1 | 220 | G | Suchwort: tricycle differential axle chain sprocket. Vor dem Kauf bestätigen lassen, dass es ein echtes Differenzial ist. Notlösung: starre Kart-Achse mit 37er-Kettenrad, dann radieren die Reifen in engen Kurven |
 | Zweite Bremsscheibe mit Sattel hinten | 1 | 50 | G | gleiche Nabe wie im Achs-Set |
 | [Vorderachsteile 110er-Quad: Querlenker 200/300 mm, Achsschenkel, Naben, 2 Scheibenbremsen mit Hauptzylinder](https://www.amazon.com/Steering-Knuckle-Spindle-Hydraulic-Cylinder/dp/B0G8K1VLPF) | 1 Satz | 170 | F* | 4-Loch-Naben nehmen, damit vorn und hinten dieselbe Felge passt |
 | Federbeine vorn 340 mm, hinten 230 bis 240 mm | 4 | 110 | G | Federrate laut Auslegung, Vorspannung einstellbar |
@@ -35,7 +35,7 @@ Plane 15 % Reserve ein, also rund 5.400 €. Die Stufen kann man nacheinander ka
 | Aluprofil 40 × 40 leicht, Nut 8 | 9,6 m | 190 | G | zugeschnitten bestellen |
 | Winkel, Nutensteine, Schrauben M8, Knotenplatten 5 mm | 1 Satz | 180 | G | Festigkeit 8.8, Schraubensicherung mittelfest |
 | Stahlwinkel und Laschen für Lenker- und Federböcke | 1 Satz | 60 | G | 5 bis 6 mm Stahl, laserschneiden lassen |
-| **Summe** | | **1.651** | | |
+| **Summe** | | **1.481** | | |
 
 ## Stufe 2 Antrieb, Lenkung, Bremse
 
@@ -43,6 +43,8 @@ Plane 15 % Reserve ein, also rund 5.400 €. Die Stufen kann man nacheinander ka
 |---|---|---:|---|---|
 | [LiFePO4-Akku 48 V / 30 Ah mit BMS, 260 × 180 × 273 mm](https://www.ebay.de/itm/355991327552) | 1 | 336 | F | Lage im Fahrzeug mit dem Hersteller klären, er liegt hier auf der Seite |
 | Ladegerät 58,4 V LiFePO4 | 1 | 60 | G |  |
+| [Getriebemotor BM1418ZXF 48 V / 1500 W, innen 5,4 : 1, rund 555 U/min am Abtrieb](https://www.aliexpress.us/item/3256812085617826.html) | 1 | 150 | F* | Ausführung 48 V und 1500 W. Drehmoment am Abtrieb schriftlich geben lassen, mindestens 20 Nm |
+| Kette 420, Ritzel 12 Zähne, Kettenrad 37 Zähne | 1 Satz | 45 | G | Ritzel muss auf die Motorwelle passen, Kettenrad auf das Differenzial |
 | [Motorregler Flipsky 75100 (VESC-Basis)](https://www.ebay.de/itm/175957038533) | 1 | 137 | F | Hallsensor-Stecker prüfen |
 | [Schneckengetriebemotor 24 V, 120 W für die Lenkung](https://www.ebay.de/itm/397299681958) | 1 | 100 | F* | mindestens 10 Nm bei rund 40 U/min, vor dem Kauf im Datenblatt prüfen |
 | Motortreiber 24 V / 30 A und Winkelsensor am Ritzel | 1 | 45 | G |  |
@@ -51,7 +53,7 @@ Plane 15 % Reserve ein, also rund 5.400 €. Die Stufen kann man nacheinander ka
 | Hauptschalter, Schütz, Vorladung, Sicherungen, Kabel, Stecker | 1 Satz | 130 | G | Sicherung direkt am Akku |
 | Spannungswandler 48 auf 24 V und 48 auf 12 V | 2 | 50 | G |  |
 | Not-Aus-Taster, 2 ESP32, CAN-Module, Fernsteuerung mit Empfänger | 1 Satz | 135 | G | Fernsteuerung mit sauberem Failsafe |
-| **Summe** | | **1.098** | | |
+| **Summe** | | **1.293** | | |
 
 ## Stufe 3 Liege und Karosserie
 

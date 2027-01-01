@@ -8,7 +8,7 @@ Eine selbstfahrende Liege, die dich über Radwege und durch die Innenstadt zur P
 
 ## Version 2: das baubare Auto
 
-Neu gezeichnet mit richtigem Fahrgestell, Kaufteilen und ebenen Karosserieplatten. Rund 4.700 € Teilekosten, Schweißen ist nicht nötig.
+Neu gezeichnet mit richtigem Fahrgestell, Kaufteilen und ebenen Karosserieplatten. Rund 4.800 € Teilekosten, gut 8 % Dauersteigung (gerechnet), Schweißen ist nicht nötig.
 
 | | |
 |---|---|

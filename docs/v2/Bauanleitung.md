@@ -46,9 +46,12 @@ Zwölf Schritte vom Profil zum fahrenden Auto. Im Bild ist jeweils **orange, was
 1. Schwingenlager unter den Querträger bei 330 mm schrauben.
 2. Achse in die beiden Schwingen legen, Lager fetten, Schwinge einhängen.
 3. Federbeine zwischen Schwinge und hintere Federtraverse setzen.
-4. Der Motor zeigt nach hinten. Sein Kabel bekommt eine lockere Schlaufe, weil die Achse federt.
+4. Motorplatte mit den beiden Haltern **auf die Schwinge** schrauben, nicht an den Rahmen. So bleibt die Kette beim Federn gleich lang.
+5. Getriebemotor auf die Platte setzen, Langlöcher nach hinten zum Spannen. Ritzel (12 Zähne) und Kettenrad (37 Zähne) mit einem Lineal in eine Flucht bringen.
+6. Kette auflegen und so spannen, dass sie sich in der Mitte rund 10 mm bewegen lässt. Kettenschutz aus Blech darüber.
+7. Das Motorkabel bekommt eine lockere Schlaufe, weil die Achse federt.
 
-**Prüfen:** Die Schwinge bewegt sich leicht, nichts streift auf 50 mm nach oben und 30 mm nach unten. Dreht man eine Nabe, dreht die andere gegenläufig. Das ist das Differenzial und richtig so.
+**Prüfen:** Die Schwinge bewegt sich leicht, nichts streift auf 50 mm nach oben und 30 mm nach unten. Dreht man eine Nabe, dreht die andere gegenläufig. Das ist das Differenzial und richtig so. Die Kette läuft eine ganze Radumdrehung lang ohne enge Stelle.
 
 ## Schritt 3: Vorderachse
 
@@ -124,7 +127,7 @@ flowchart LR
 
 In die Not-Aus-Kette kommen in Reihe: Taster innen, Taster am Heck, Funk-Aus der Fernsteuerung und ein Kontakt des Sicherheitsrechners. Jeder allein kann anhalten.
 
-**Regler einstellen:** zuerst Motorerkennung mit angehobenen Rädern. Dann Motorstrom auf 50 A, Akkustrom auf 40 A, Rückspeisung auf 10 A und Drehzahl auf 1.800 U/min begrenzen. Das sind rund 15 km/h. Temperaturfühler am Motor anschließen und ab 80 °C abregeln.
+**Regler einstellen:** zuerst Motorerkennung mit angehobenen Rädern. Dann Motorstrom auf 45 A, Akkustrom auf 30 A, Rückspeisung auf 10 A und Motordrehzahl auf 3.200 U/min begrenzen. Das sind rund 15 km/h. Temperaturfühler am Motor anschließen und ab 80 °C abregeln.
 
 **Prüfen:** Räder in der Luft. Vorwärts, rückwärts, lenken, bremsen. Danach jeden der vier Not-Aus-Wege einzeln auslösen.
 
@@ -139,6 +142,7 @@ Jetzt fährt es ferngesteuert, ohne Person und mit 100 kg Sandsäcken. Erst 3 km
 | Kreis mit 7 m Radius bei 15 km/h | kein Rad hebt ab |
 | 3-cm-Kante bei 6 km/h | nichts schlägt durch, keine Schraube ist locker |
 | 20 Minuten Fahrt | Motor unter 80 °C |
+| 8 % Steigung, 10 Minuten bei 8 km/h | Motor unter 80 °C, Regler regelt nicht ab |
 
 **Hier ist der beste Punkt für eine Pause.** Bis hierher kostet es gut die Hälfte des Geldes, und alles Riskante ist geprüft.
 
@@ -219,4 +223,4 @@ Der Sicherheitsrechner ist ein eigener kleiner Chip. Er liest Lidar und Not-Aus 
 
 - **Vor jeder Fahrt:** Not-Aus, Bremse, Reifendruck, Lackstriche an der Vorderachse.
 - **Nach den ersten 10 km:** alle Rahmen- und Radschrauben nachziehen.
-- **Alle 100 km:** Lager, Kugelköpfe, Bremsbeläge, Kabel an der Hinterachse.
+- **Alle 100 km:** Kette spannen und schmieren, Lager, Kugelköpfe, Bremsbeläge, Kabel an der Hinterachse.

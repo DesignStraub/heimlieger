@@ -13,7 +13,7 @@ eur = lambda x: f"{x:,.0f}".replace(",", ".")
 # Stufe, Teil, Menge, Euro gesamt, Herkunft, Link, Worauf achten.  Herkunft: F = Angebot gefunden, G = geschaetzt
 T = [
  ("1 Rollendes Fahrgestell", [
-  ("Hinterachs-Set 30 Zoll (760 mm) mit Differenzialmotor 48 V / 1500 W, 9,5 : 1, Naben, Bremssattel", "1", 390, "F*", "https://www.ebay.com/itm/256192037619", "Ausführung mit 48 V bestellen, nicht 72 V. Kit mit Schwingenrahmen spart Schweißarbeit"),
+  ("Hinterachse 30 Zoll (760 mm) mit Differenzial **für Kettenantrieb**, Naben, Bremssattel", "1", 220, "G", "", "Suchwort: tricycle differential axle chain sprocket. Vor dem Kauf bestätigen lassen, dass es ein echtes Differenzial ist. Notlösung: starre Kart-Achse mit 37er-Kettenrad, dann radieren die Reifen in engen Kurven"),
   ("Zweite Bremsscheibe mit Sattel hinten", "1", 50, "G", "", "gleiche Nabe wie im Achs-Set"),
   ("Vorderachsteile 110er-Quad: Querlenker 200/300 mm, Achsschenkel, Naben, 2 Scheibenbremsen mit Hauptzylinder", "1 Satz", 170, "F*", "https://www.amazon.com/Steering-Knuckle-Spindle-Hydraulic-Cylinder/dp/B0G8K1VLPF", "4-Loch-Naben nehmen, damit vorn und hinten dieselbe Felge passt"),
   ("Federbeine vorn 340 mm, hinten 230 bis 240 mm", "4", 110, "G", "", "Federrate laut Auslegung, Vorspannung einstellbar"),
@@ -28,6 +28,8 @@ T = [
  ("2 Antrieb, Lenkung, Bremse", [
   ("LiFePO4-Akku 48 V / 30 Ah mit BMS, 260 × 180 × 273 mm", "1", 336, "F", "https://www.ebay.de/itm/355991327552", "Lage im Fahrzeug mit dem Hersteller klären, er liegt hier auf der Seite"),
   ("Ladegerät 58,4 V LiFePO4", "1", 60, "G", "", ""),
+  ("Getriebemotor BM1418ZXF 48 V / 1500 W, innen 5,4 : 1, rund 555 U/min am Abtrieb", "1", 150, "F*", "https://www.aliexpress.us/item/3256812085617826.html", "Ausführung 48 V und 1500 W. Drehmoment am Abtrieb schriftlich geben lassen, mindestens 20 Nm"),
+  ("Kette 420, Ritzel 12 Zähne, Kettenrad 37 Zähne", "1 Satz", 45, "G", "", "Ritzel muss auf die Motorwelle passen, Kettenrad auf das Differenzial"),
   ("Motorregler Flipsky 75100 (VESC-Basis)", "1", 137, "F", "https://www.ebay.de/itm/175957038533", "Hallsensor-Stecker prüfen"),
   ("Schneckengetriebemotor 24 V, 120 W für die Lenkung", "1", 100, "F*", "https://www.ebay.de/itm/397299681958", "mindestens 10 Nm bei rund 40 U/min, vor dem Kauf im Datenblatt prüfen"),
   ("Motortreiber 24 V / 30 A und Winkelsensor am Ritzel", "1", 45, "G", "", ""),

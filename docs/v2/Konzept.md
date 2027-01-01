@@ -8,7 +8,7 @@ Die erste Fassung war eine Gondel auf vier kleinen Rädern. Im Video funktionier
 
 | | v1 | v2 | Warum |
 |---|---|---|---|
-| Antrieb | 4 Nabenmotoren | 1 Motor mit Differenzial an der Hinterachse | fertiges Set, ein Regler statt vier |
+| Antrieb | 4 Nabenmotoren | 1 Getriebemotor, Kette und Differenzial hinten | schafft Berge, ein Regler statt vier |
 | Lenkung | 4 drehbare Radmodule | Achsschenkel vorn mit Zahnstange | Kaufteile, lässt sich mechanisch begrenzen |
 | Federung | nicht konstruiert | Doppelquerlenker vorn, Schwinge hinten | Kopfsteinpflaster |
 | Räder | Ø 32 cm | Ø 42 cm | rollen besser über Kanten, sehen nach Auto aus |
@@ -28,8 +28,9 @@ Die erste Fassung war eine Gondel auf vier kleinen Rädern. Im Video funktionier
 | Radstand / Spur | 170 / 78 cm |
 | Leermasse / Nutzlast | rund 190 / 100 kg |
 | Tempo | höchstens 15 km/h |
-| Reichweite | rund 54 km (gerechnet) |
-| Teilekosten | rund 4.700 €, mit Reserve 5.400 € |
+| Reichweite | rund 54 km eben, rund 10 km bergauf bei 8 % (gerechnet) |
+| Steigung | gut 8 % dauernd, 15 % kurz (gerechnet) |
+| Teilekosten | rund 4.800 €, mit Reserve 5.500 € |
 
 ## So ist es aufgebaut
 
@@ -53,7 +54,7 @@ Das CAD-Modell prüft sich bei jedem Lauf selbst. Im jetzigen Stand gibt es kein
 
 ## Was noch offen ist
 
-1. **Motorleistung:** Mit dem 1000-W-Motor sind dauerhaft nur knapp 2 % Steigung drin, mit 1500 W knapp 4 %. Für eine hügelige Stadt reicht das nicht. Abhilfe wären eine größere Übersetzung oder kleinere Räder.
+1. **Antrieb:** Rechnerisch schafft er beladen gut 8 % Steigung auf Dauer und 15 % für kurze Rampen. Das hängt am Drehmoment des Motors, und dazu widersprechen sich die Händler. Gerechnet ist mit dem kleinsten Wert. Ein Differenzial mit Kettenrad muss man beim Händler gezielt anfragen.
 2. **Kaufteile:** Viele Händler nennen keine genauen Maße. Lochkreise, Lenkerlängen und Federlängen muss man nachmessen.
 3. **Festigkeit:** Der Längsholm ist überschlägig gerechnet. Knoten, Lenkerböcke und Gerüst sind es nicht.
 4. **Wanken:** Die hinteren Federn stehen nah beieinander. Ob es einen Stabilisator braucht, zeigt die Kurvenfahrt in Schritt 7.

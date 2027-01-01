@@ -24,11 +24,11 @@
  "spur": 780,
  "lenkwinkel": 32,
  "rad_r": 208,
- "leer_kg": 176.3,
+ "leer_kg": 180.5,
  "schwerpunkt_mm": [
-  734,
+  714,
   1,
-  390
+  386
  ],
  "fahrgast_schwerpunkt_mm": [
   619,
@@ -37,7 +37,7 @@
  ],
  "gruppen_kg": {
   "Rahmen": 23.5,
-  "Hinterachse": 24.7,
+  "Hinterachse": 28.9,
   "Vorderachse": 14.8,
   "Raeder": 21.4,
   "Lenkung": 4.8,

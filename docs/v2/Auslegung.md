@@ -7,7 +7,7 @@ Erzeugt von [`cad/v2/auslegung.py`](../../cad/v2/auslegung.py) aus dem CAD-Model
 | Baugruppe | kg |
 |---|---:|
 | Rahmen | 23,5 |
-| Hinterachse | 24,7 |
+| Hinterachse | 28,9 |
 | Vorderachse | 14,8 |
 | Räder | 21,4 |
 | Lenkung | 4,8 |
@@ -19,25 +19,28 @@ Erzeugt von [`cad/v2/auslegung.py`](../../cad/v2/auslegung.py) aus dem CAD-Model
 | Flügeltüren | 12,0 |
 | Licht und Sensoren | 2,5 |
 | Schrauben, Kabel, Kleber, Schlösser (Annahme) | 12,0 |
-| **Leermasse** | **188** |
+| **Leermasse** | **192** |
 | Nutzlast | 100 |
-| **Gesamt** | **288** |
+| **Gesamt** | **292** |
 
-Achslast vorn / hinten beladen: 118 / 171 kg.
+Achslast vorn / hinten beladen: 117 / 175 kg.
 
 ## Antrieb
 
 | Größe | Wert | Ansatz |
 |---|---:|---|
-| Leistung bei 15 km/h, eben | 382 W | Rollwiderstand 0,018; c_w·A 0,45 m²; Wirkungsgrad 72 %; 60 W Elektronik |
+| Leistung bei 15 km/h, eben | 386 W | Rollwiderstand 0,018; c_w·A 0,45 m²; Wirkungsgrad 72 %; 60 W Elektronik |
 | Reichweite bei 15 km/h | 54 km | 1.536 Wh, davon 90 % nutzbar |
-| Motordrehzahl bei 15 km/h | 1 817 1/min | Übersetzung 9,5 : 1, Reifen Ø 416 mm |
-| Zugkraft dauernd | 102 N | 2,62 Nm laut Händler, Getriebe 85 % |
-| Steigung dauernd | 1,8 % | aus der Dauerzugkraft |
-| 6 % Steigung, 10 km/h | 5,7 Nm, 50 A | 2,2-fache Nennlast |
-| 10 % Steigung, 6 km/h | 8,6 Nm, 75 A | 3,3-fache Nennlast, nur kurz und mit Temperaturfühler |
+| Übersetzung gesamt | 16,7 : 1 | Getriebemotor 5,4 : 1, Kette 12 : 37 |
+| Motordrehzahl bei 15 km/h | 3 185 1/min | Nenndrehzahl 3 000, Reifen Ø 416 mm |
+| Tempo bei Nenndrehzahl | 14,1 km/h | |
+| Zugkraft dauernd | 290 N | 20,6 Nm am Getriebe laut Händler, Kette 95 % |
+| **Steigung dauernd** | **8,3 %** | beladen, 292 kg |
+| 8 % Steigung, 8 km/h | 1 038 W aus dem Akku | 1,0-fache Nennlast |
+| 15 % Rampe, 5 km/h | 1 104 W aus dem Akku | 1,6-fache Nennlast, nur kurz |
+| Reichweite auf 8 % Steigung | 10,7 km, 852 Höhenmeter | bis der Akku leer ist |
 
-> **Der 1000-W-Motor ist zu knapp.** Dauerhaft schafft er beladen nur 1,8 %. Deshalb steht in der Stückliste die 1500-W-Ausführung. Mit 1,5-fachem Moment wären es 3,6 %, kurze Rampen gehen mit Überlast. Für längere Berge braucht es eine größere Übersetzung.
+> **Unsicher ist das Drehmoment.** Händler nennen für denselben Motor 20,6, 43 und 60 Nm. Gerechnet ist mit dem kleinsten Wert. Er passt zu 1500 W bei 555 1/min und 80 % Wirkungsgrad.
 
 ## Bremse
 
@@ -45,16 +48,16 @@ Achslast vorn / hinten beladen: 118 / 171 kg.
 |---|---:|---|
 | Anhalteweg aus 15 km/h, normal | 5,2 m | 2 m/s², 0,2 s Reaktion |
 | Anhalteweg aus 15 km/h, Not | 2,8 m | 4,5 m/s², nur mit Gurt |
-| Zangenkraft je Sattel vorn, Not | 1 730 N | Vorderachse trägt 54 % der Last |
-| Zangenkraft je Sattel hinten, Parken | 736 N | 15 % Gefälle, beide Räder |
+| Zangenkraft je Sattel vorn, Not | 1 728 N | Vorderachse trägt 53 % der Last |
+| Zangenkraft je Sattel hinten, Parken | 747 N | 15 % Gefälle, beide Räder |
 
 ## Fahrwerk und Lenkung
 
 | Größe | Wert | Ansatz |
 |---|---:|---|
 | Wendekreis außen | 7,7 m | 32° am kurveninneren Rad |
-| Federrate vorn / hinten | 10 / 11 N/mm | 1,8 Hz Aufbaufrequenz |
-| Zahnstangenkraft im Stand | 548 N | Reibwert 0,7, Spurhebel 90 mm |
+| Federrate vorn / hinten | 10 / 12 N/mm | 1,8 Hz Aufbaufrequenz |
+| Zahnstangenkraft im Stand | 546 N | Reibwert 0,7, Spurhebel 90 mm |
 | Moment am Ritzel im Stand | 5,6 Nm | Ritzelradius 10,2 mm, ohne Reibung im Lenkgetriebe |
 | Ritzeldrehzahl für 25°/s | 37 1/min | |
 
@@ -63,15 +66,15 @@ Achslast vorn / hinten beladen: 118 / 171 kg.
 | Größe | Wert | Ansatz |
 |---|---:|---|
 | Schwerpunkthöhe mit Person | 47 cm | aus CAD |
-| Kippwinkel zur Seite | 39° | Spur 780 mm, ohne Wankneigung |
-| Kippgrenze Querbeschleunigung | 8,1 m/s² | begrenzt auf 2,5 m/s² |
+| Kippwinkel zur Seite | 40° | Spur 780 mm, ohne Wankneigung |
+| Kippgrenze Querbeschleunigung | 8,2 m/s² | begrenzt auf 2,5 m/s² |
 | Kleinster Radius bei 15 km/h | 6,9 m | aus dem Limit |
 
 ## Rahmen
 
 | Größe | Wert | Ansatz |
 |---|---:|---|
-| Biegespannung Längsholm | 80 N/mm² | 3-fache Last in der Mitte, W = 17,4 cm³ |
+| Biegespannung Längsholm | 82 N/mm² | 3-fache Last in der Mitte, W = 17,4 cm³ |
 | Durchbiegung bei Normallast | 2,3 mm | |
 
 Aluprofile dieser Art haben meist um 200 N/mm² Streckgrenze. Schwachstelle sind nicht die Profile, sondern die Verbindungen. Deshalb sitzt an jedem Knoten der Vorderachse eine durchgeschraubte Platte statt nur ein Nutwinkel.

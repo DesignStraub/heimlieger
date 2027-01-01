@@ -18,10 +18,11 @@ F = crr * m * g + .6 * cwa * v * v
 P = F * v / eta + pel
 E = 51.2 * 30 * .9
 t = E / P
-# Motor laut Haendlerangaben zum Achsset
-i, MN, nN, etg = 9.5, 2.62, 4800, .85
-KT = MN / 23  # Nm/A, aus 1000 W / 48 V und 90 % Wirkungsgrad
-FN = MN * i * etg / r
+# Getriebemotor BM1418ZXF laut Haendler: 1500 W, 3000 1/min, innen 5,4 : 1, 20,6 Nm am Abtrieb. Dazu Kette 12 : 37.
+IG, IK, MAB, nN, etg = 5.4, 37 / 12, 20.6, 3000, .95
+i, MN = IG * IK, MAB / IG
+KT = MN / 26.2  # Nm/A, Volllaststrom laut Haendler
+FN = MAB * IK * etg / r
 
 
 def steig(p, vk):
@@ -31,8 +32,7 @@ def steig(p, vk):
     return f, mm, mm / KT, f * vk / 3.6 / .6
 
 
-S6, S10 = steig(6, 10), steig(10, 6)
-dauer = math.degrees(0)
+S8, S15 = steig(8, 8), steig(15, 5)
 p_dauer = 100 * (FN / (m * g) - crr)
 n15 = v / (2 * math.pi * r) * 60 * i
 spur = D["spur"] / 1000
@@ -85,12 +85,15 @@ o += [f"| Schrauben, Kabel, Kleber, Schlösser (Annahme) | {f(KLEIN)} |", f"| **
       "## Antrieb", "", "| Größe | Wert | Ansatz |", "|---|---:|---|",
       f"| Leistung bei 15 km/h, eben | {f(P, 0)} W | Rollwiderstand 0,018; c_w·A 0,45 m²; Wirkungsgrad 72 %; 60 W Elektronik |",
       f"| Reichweite bei 15 km/h | {f(t * 15, 0)} km | 1.536 Wh, davon 90 % nutzbar |",
-      f"| Motordrehzahl bei 15 km/h | {f(n15, 0)} 1/min | Übersetzung 9,5 : 1, Reifen Ø 416 mm |",
-      f"| Zugkraft dauernd | {f(FN, 0)} N | 2,62 Nm laut Händler, Getriebe 85 % |",
-      f"| Steigung dauernd | {f(p_dauer)} % | aus der Dauerzugkraft |",
-      f"| 6 % Steigung, 10 km/h | {f(S6[1])} Nm, {f(S6[2], 0)} A | {f(S6[1] / MN)}-fache Nennlast |",
-      f"| 10 % Steigung, 6 km/h | {f(S10[1])} Nm, {f(S10[2], 0)} A | {f(S10[1] / MN)}-fache Nennlast, nur kurz und mit Temperaturfühler |", "",
-      f"> **Der 1000-W-Motor ist zu knapp.** Dauerhaft schafft er beladen nur {f(p_dauer)} %. Deshalb steht in der Stückliste die 1500-W-Ausführung. Mit 1,5-fachem Moment wären es {f(100 * (1.5 * FN / (m * g) - crr))} %, kurze Rampen gehen mit Überlast. Für längere Berge braucht es eine größere Übersetzung.", "",
+      f"| Übersetzung gesamt | {f(i)} : 1 | Getriebemotor 5,4 : 1, Kette 12 : 37 |",
+      f"| Motordrehzahl bei 15 km/h | {f(n15, 0)} 1/min | Nenndrehzahl {f(nN, 0)}, Reifen Ø 416 mm |",
+      f"| Tempo bei Nenndrehzahl | {f(nN / n15 * 15)} km/h | |",
+      f"| Zugkraft dauernd | {f(FN, 0)} N | 20,6 Nm am Getriebe laut Händler, Kette 95 % |",
+      f"| **Steigung dauernd** | **{f(p_dauer)} %** | beladen, {f(m, 0)} kg |",
+      f"| 8 % Steigung, 8 km/h | {f(S8[3], 0)} W aus dem Akku | {f(S8[1] / MN)}-fache Nennlast |",
+      f"| 15 % Rampe, 5 km/h | {f(S15[3], 0)} W aus dem Akku | {f(S15[1] / MN)}-fache Nennlast, nur kurz |",
+      f"| Reichweite auf 8 % Steigung | {f(E / S8[3] * 8)} km, {f(E / S8[3] * 8 * 80, 0)} Höhenmeter | bis der Akku leer ist |", "",
+      "> **Unsicher ist das Drehmoment.** Händler nennen für denselben Motor 20,6, 43 und 60 Nm. Gerechnet ist mit dem kleinsten Wert. Er passt zu 1500 W bei 555 1/min und 80 % Wirkungsgrad.", "",
       "## Bremse", "", "| Größe | Wert | Ansatz |", "|---|---:|---|",
       f"| Anhalteweg aus 15 km/h, normal | {f(nor)} m | 2 m/s², 0,2 s Reaktion |",
       f"| Anhalteweg aus 15 km/h, Not | {f(notb)} m | 4,5 m/s², nur mit Gurt |",

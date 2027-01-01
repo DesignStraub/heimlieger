@@ -148,8 +148,30 @@ H = ("Hinterachse", 2)
 AZ = RAD_R
 beide("Achsrohr_hinten", lambda s: zyl((0, s * 60, AZ), (0, s * 345, AZ), 18), *H, "Stahl", kg=2.0)
 beide("Nabe_hinten", lambda s: zyl((0, s * 345, AZ), (0, s * 372, AZ), 30) + zyl((0, s * 372, AZ), (0, s * 380, AZ), 68), *H, "Stahl", kg=1.0)
-teil("Differenzial", zyl((0, -60, AZ), (0, 60, AZ), 75) + zyl((-60, -60, AZ + 12), (-60, 60, AZ + 12), 55), *H, "Guss", kg=6.0)
-teil("Motor_48V_1000W", zyl((-130, -75, AZ + 22), (-130, 75, AZ + 22), 62), *H, "Schwarz", kg=6.0)
+teil("Differenzial", zyl((0, -60, AZ), (0, 60, AZ), 62) + zyl((0, 60, AZ), (0, 78, AZ), 34), *H, "Guss", kg=5.0)
+# Getriebemotor 5,4 : 1, Kette 420 mit 12 : 37 Zaehnen, alles auf der Schwinge. Die Kettenlaenge bleibt beim Federn gleich.
+MX, MZ, R12, R37 = -150, AZ + 30, 12 * 12.7 / 2 / math.pi, 37 * 12.7 / 2 / math.pi
+teil("Getriebemotor_48V_1500W", zyl((MX, -95, MZ), (MX, 35, MZ), 60) + zyl((MX, 35, MZ), (MX, 68, MZ), 52) + zyl((MX, 68, MZ), (MX, 90, MZ), 8), *H, "Schwarz", kg=7.5)
+
+
+def kette():
+    """Umriss aus zwei Kreisen und den Aussentangenten, 420er Kette."""
+    d = math.hypot(MX, MZ - AZ)
+    w, t = math.atan2(MZ - AZ, MX), math.acos((R37 - R12) / d)
+    f = lambda m, r, a: (m[0] + r * math.cos(a), 84, m[1] + r * math.sin(a))
+
+    def band(dr):
+        pl = [f((0, AZ), R37 + dr, w + t), f((MX, MZ), R12 + dr, w + t), f((MX, MZ), R12 + dr, w - t), f((0, AZ), R37 + dr, w - t)]
+        k = extrude(make_face(Wire.make_polygon([Vector(*q) for q in pl], close=True)), amount=5, dir=(0, 1, 0), both=True)
+        return k + zyl((0, 79, AZ), (0, 89, AZ), R37 + dr) + zyl((MX, 79, MZ), (MX, 89, MZ), R12 + dr)
+    return band(5) - band(-4)
+
+
+teil("Kettenrad_37", zyl((0, 81, AZ), (0, 87, AZ), R37 - 4.5) - zyl((0, 79, AZ), (0, 89, AZ), 20), *H, "Stahl", kg=.9)
+teil("Kettenritzel_12", zyl((MX, 81, MZ), (MX, 87, MZ), R12 - 4.5) - zyl((MX, 79, MZ), (MX, 89, MZ), 8.2), *H, "Stahl", kg=.15)
+teil("Kette_420", kette(), *H, "Guss", kg=.7)
+beide("Motorhalter", lambda s: kasten(MX - 45, -40, s * 99, s * 104, AZ - 46, AZ + 40) + kasten(-70, -40, s * 99, s * 104.9, AZ - 46, AZ - 20), *H, "Stahl", kg=.6)
+teil("Motorplatte", kasten(MX - 45, MX + 45, -99, 62, MZ - 68, MZ - 62), *H, "Stahl", kg=.7)
 
 
 def schwinge(s):
@@ -548,7 +570,7 @@ def p_lenkung(hub):
 def p_hinten(_):
     f = []
     for hub in (-30, 50):
-        for a in ("Motor_48V_1000W", "Differenzial", "Reifen_HL", "Achsrohr_hinten_L"):
+        for a in ("Getriebemotor_48V_1500W", "Kette_420", "Motorhalter_L", "Motorplatte", "Differenzial", "Reifen_HL", "Achsrohr_hinten_L"):
             for t in TEILE:
                 if t["gruppe"] not in ("Hinterachse", "Raeder", "Bremse"):
                     f += melde(f"Hinterachse Hub {hub}", Pos(0, 0, hub) * NACH[a]["k"], t["k"], a, t["name"])

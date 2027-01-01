@@ -228,14 +228,56 @@
   "gruppe": "Hinterachse",
   "schritt": 2,
   "material": "Guss",
-  "kg": 6.0
+  "kg": 5.0
  },
  {
-  "name": "Motor_48V_1000W",
+  "name": "Getriebemotor_48V_1500W",
   "gruppe": "Hinterachse",
   "schritt": 2,
   "material": "Schwarz",
-  "kg": 6.0
+  "kg": 7.5
+ },
+ {
+  "name": "Kettenrad_37",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 0.9
+ },
+ {
+  "name": "Kettenritzel_12",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 0.15
+ },
+ {
+  "name": "Kette_420",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Guss",
+  "kg": 0.7
+ },
+ {
+  "name": "Motorhalter_L",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 0.6
+ },
+ {
+  "name": "Motorhalter_R",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 0.6
+ },
+ {
+  "name": "Motorplatte",
+  "gruppe": "Hinterachse",
+  "schritt": 2,
+  "material": "Stahl",
+  "kg": 0.7
  },
  {
   "name": "Schwinge_L",
